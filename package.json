@@ -1,0 +1,25 @@
+{
+  "name": "rc-app-gen",
+  "version": "1.0.0",
+  "description": "AI-powered CLI to generate Rocket.Chat Apps using Gemini",
+  "type": "module",
+  "bin": {
+    "rc-app-gen": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["rocket.chat", "apps-engine", "ai", "gemini", "code-generator", "cli"],
+  "author": "",
+  "license": "MIT"
+}
